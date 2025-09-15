@@ -1,0 +1,21 @@
+nav{
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    padding: var(--spacing-400) 0;
+}
+
+.nav_btn{
+    padding: var(--spacing-100) var(--spacing-200);
+    display: flex;
+    gap: var(--spacing-200);
+    align-items: center;
+    background-color: var(--neutral-800);
+    border: none;
+    color: var(--neutral-0);
+    border-radius: var(--radius-8);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
